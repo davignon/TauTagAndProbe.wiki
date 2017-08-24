@@ -1,9 +1,9 @@
-Incoming developments:
-**1) Fitter package update**
-**2) Multiple taus**
-**3) Enabling running on AOD instead of MiniAOD**
-**4) Resolutions code**
-5) Commit L1+Reco merger?
-6) Commit calibrations BDT?
-7) Commit rate code?
-8) Commit isolation code?
+**Incoming developments:**
+2. ** Fitter package update**
+3. ** Multiple taus**
+4. ** Enabling running on AOD instead of MiniAOD**
+5. ** Resolutions code**
+6.  Commit L1+Reco merger?
+7.  Commit calibrations BDT?
+8.  Commit rate code?
+9.  Commit isolation code?
